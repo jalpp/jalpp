@@ -1,2 +1,2 @@
 
-**Everyone is fighting a battle, some are fighting others, some fighting themselves, I'm fighting myself from yesterday.**
+I contribute to various open source apps for fun in my free time
