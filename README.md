@@ -1,2 +1,2 @@
 
-I contribute to various open source apps for fun in my free time
+A commit a day, keeps doctor away
